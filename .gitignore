@@ -1,0 +1,99 @@
+# =============================================================================
+# .gitignore — incabin-voice-assistant
+# =============================================================================
+# Models are large binary files. We version the download scripts, not the binaries,
+# so every environment pulls the exact same quantized weights.
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (large binaries — download via scripts/download_models.sh)
+models/**/*.bin
+models/**/*.onnx
+models/**/*.pb
+!models/**/.gitkeep
+
+# Data (audio recordings, test fixtures can be large)
+data/car_noise/*.wav
+data/test_utterances/*.wav
+
+# Docker
+.dockerignore
+
+# Local environment
+.env

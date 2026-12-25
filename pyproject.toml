@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "incabin-assistant"
+version = "0.1.0"
+description = "Offline in-cabin voice assistant pipeline (wake word -> VAD -> ASR -> intent -> TTS)"
+requires-python = ">=3.10"
+authors = [{ name = "Dwalunje" }]
+dependencies = []
+
+[project.scripts]
+incabin = "incabin_assistant.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["incabin_assistant*"]
